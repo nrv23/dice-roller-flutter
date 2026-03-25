@@ -1,0 +1,44 @@
+Hot reload de Flutter
+
+Presionar alguna de estas teclas en la terminal donde esta corriendo la aplicacion
+r = hot reload
+R = hot restart
+
+En Flutter las aplicacion se basan en widgets
+🔹 Niveles:
+    runApp → arranca todo
+    MaterialApp → configuración global (tema, rutas, etc.)
+    home → pantalla inicial
+    Scaffold → estructura visual de ESA pantalla
+
+    en dart, const evita la duplicacion de datos en memoria
+
+    Si Flutter puede saber el valor antes de correr la app → usa const}
+
+    en dart se usa var para declarar variables:
+
+    var num1; 
+    var num2;
+
+    dart tiene dos tipos de variables, las posicionales y las variables de nombre
+
+    variables nulables en dart 
+
+    ejemplos 
+    int? numero;
+    String? texto;
+
+
+
+    diferencia entre const y final.
+
+    Const se usa cuando el valor ya sea del widget o variable se sabe antes de compilar y nunca va cambiar, inmutable en todo el tiempo de ejecucion.
+    final se usa cuando el valor se obtiene y el compilador no se necesita saber su valor. Por ejemplo una consulta de bd
+    const depende de que el compilador sepa el valor antes de su ejecucion.
+    final no necesita que el compilador sepa el valor, el valor se obtiene una vez y no se cambia.
+    ejemplos:
+
+    const x = 10;
+    final userName = getUserName();
+
+    una clase que empiece con _ en su nombre, indica que la clase es privada
